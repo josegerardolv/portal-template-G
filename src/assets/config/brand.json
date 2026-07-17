@@ -1,0 +1,10 @@
+{
+  "title": "Portal de Servicios",
+  "subtitle": "Gestión Corporativa",
+  "orgName": "Mi Organización",
+  "logo": "assets/images/icons/Icon.svg",
+  "footerLogo": "assets/images/icons/Icon_gob.svg",
+  "version": "1.0.0",
+  "supportEmail": "soporte@miempresa.com",
+  "remoteConfigUrl": ""
+}
